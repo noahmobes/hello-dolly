@@ -2,7 +2,7 @@
     "$schema": "https://playground.wordpress.net/blueprint-schema.json",
     "meta": {
 		"title": "Hello Dolly Demo",
-		"description": "Blueprint with demo for Hello Dolly plugin",
+		"description": "Blueprint with a demo for the Hello Dolly plugin",
 		"author": "noahmobes",
 		"categories": ["Pulgins", "default"]
 	},
